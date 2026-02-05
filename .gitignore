@@ -1,0 +1,34 @@
+# Node
+node_modules/
+.npm/
+npm-debug.log*
+yarn-error.log*
+
+# Next.js
+.next/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+ENV/
+.env
+
+# FastAPI uploads
+uploads/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Docker
+*.log
+
+# Local env files
+apps/api/.env
